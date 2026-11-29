@@ -1,0 +1,166 @@
+{
+  "source": "https://skynet.ru/vse-oborudovanie/",
+  "checked_at": "2026-11-28",
+  "tv_boxes": [
+    {
+      "model": "TVIP S-710",
+      "price_rub": 3600,
+      "monthly_rub": 360,
+      "ethernet": true,
+      "wifi": false,
+      "wifi_standard": null,
+      "wifi_2_4ghz": false,
+      "wifi_5ghz": false,
+      "bluetooth_remote": null,
+      "bluetooth_headphones": null,
+      "hdr_4k": true,
+      "ivi_app": true,
+      "timeshift_pause": true,
+      "favorites_list": true,
+      "parental_control": true,
+      "hdmi_cable_included": true,
+      "ir_extender_included": true,
+      "usb_power_from_tv": true,
+      "url": "https://skynet.ru/tv/kak-smotret-tv/cifrovoe-tv-na-televizore/tv-pristavka-s-710/"
+    },
+    {
+      "model": "TVIP S-705",
+      "price_rub": 4700,
+      "monthly_rub": null,
+      "ethernet": true,
+      "wifi": true,
+      "wifi_standard": "802.11 b/g/n/ac",
+      "wifi_2_4ghz": true,
+      "wifi_5ghz": true,
+      "bluetooth_remote": true,
+      "bluetooth_headphones": true,
+      "hdr_4k": true,
+      "ivi_app": true,
+      "timeshift_pause": true,
+      "favorites_list": true,
+      "parental_control": true,
+      "hdmi_cable_included": true,
+      "ir_extender_included": null,
+      "usb_power_from_tv": null,
+      "url": "https://skynet.ru/tv/kak-smotret-tv/cifrovoe-tv-na-televizore/tv-pristavka-s-705/"
+    }
+  ],
+  "mesh_systems": [
+    {
+      "model": "Cudy M3000 (1-Pack)",
+      "price_rub": 4500,
+      "modules": 1,
+      "wifi_standard": "Wi-Fi 6",
+      "wifi_2_4ghz_mbps": 574,
+      "wifi_5ghz_mbps": 2402,
+      "wan_gbps": 2.5,
+      "lan_ports": 1,
+      "lan_gbps": 1,
+      "antennas": 5,
+      "antennas_external": false,
+      "beamforming": true,
+      "fast_roaming": true,
+      "vpn": true,
+      "cloud_management": true,
+      "max_devices": 200,
+      "url": "https://skynet.ru/internet/oborudovanie/CUDY-M3000-(1-Pack)-Mesh-sistema-Wi-Fi-6-AX3000/"
+    }
+  ],
+  "routers": [
+    {
+      "model": "Cudy WR3000",
+      "price_rub": 3500,
+      "wifi_standard": "Wi-Fi 6",
+      "wifi_2_4ghz": true,
+      "wifi_5ghz": true,
+      "lan_ports": 4,
+      "lan_gbps": 1,
+      "antennas": 4,
+      "antennas_external": true,
+      "mu_mimo": true,
+      "beamforming": true,
+      "ofdma": true,
+      "wpa3": true,
+      "vpn_protocols": ["PPTP", "L2TP", "OpenVPN", "WireGuard", "IPSec", "ZeroTier"],
+      "url": "https://skynet.ru/internet/oborudovanie/Cudy-WR3000/"
+    }
+  ],
+  "mesh_routers": [
+    {
+      "model": "TP-Link Deco M4",
+      "price_rub": 16000,
+      "modules": 3,
+      "wifi_standard": "Wi-Fi 5",
+      "wifi_2_4ghz_mbps": 300,
+      "wifi_5ghz_mbps": 867,
+      "lan_gbps": 1,
+      "antennas": 2,
+      "antennas_external": false,
+      "mu_mimo": true,
+      "seamless_roaming": true,
+      "memory_mb": 128,
+      "max_devices": 100,
+      "coverage_m2": 120,
+      "wired_backhaul": true,
+      "wireless_backhaul": true,
+      "notes": "Каталог: модули нужно соединить проводом; карточка: возможно и беспроводное соединение",
+      "url": "https://skynet.ru/internet/oborudovanie/mesh-tp-link-deco-m4-3/"
+    }
+  ],
+  "ont": [
+    {
+      "model": "Eltex NTU-1L",
+      "price_rub": 1800,
+      "monthly_rub": 100,
+      "technology": "GPON",
+      "downstream_mbps": 2488,
+      "upstream_mbps": 1244,
+      "optical_connector": "SC/APC",
+      "lan_ports": 1,
+      "lan_gbps": 1,
+      "wifi": false,
+      "max_distance_km": 20,
+      "qos": true,
+      "vlan_802_1q": true,
+      "power_w_max": 5,
+      "power_supply": "12 В / 0,5 А",
+      "dimensions_mm": "80.3x29x94.3",
+      "url": "https://skynet.ru/internet/oborudovanie/ONU-Eltex-viborg/"
+    }
+  ],
+  "switches": [
+    {
+      "model": "Коммутатор Cudy",
+      "price_rub": 1200,
+      "ports": 5,
+      "managed": false,
+      "url": "https://skynet.ru/internet/oborudovanie/kommutator-cudy/"
+    }
+  ],
+  "powerline": [
+    {
+      "model": "Tenda PH6",
+      "price_per_unit_rub": 1750,
+      "min_units": 2,
+      "kit_from_rub": 3500,
+      "max_mbps": 1000,
+      "auto_setup": true,
+      "passthrough_socket": true,
+      "energy_saving": null,
+      "url": "https://skynet.ru/internet/oborudovanie/powerline-tenda-ph6/"
+    },
+    {
+      "model": "TP-Link AV600",
+      "price_per_unit_rub": 1750,
+      "min_units": 2,
+      "kit_from_rub": 3500,
+      "max_mbps": 600,
+      "auto_setup": true,
+      "passthrough_socket": null,
+      "energy_saving": true,
+      "url": "https://skynet.ru/internet/oborudovanie/powerline-tp-link-av600/"
+    }
+  ]
+}
+
+

@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "SkyNet — маскот-помощник (демо)",
+  "version": "1.1.0",
+  "description": "Показывает маскота и контекстные подсказки на сайте SkyNet.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://skynet.ru/*",
+        "https://www.skynet.ru/*"
+      ],
+      "js": [
+        "order-workflow.js",
+        "content.js",
+        "ui.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "frames/*.png",
+        "icons/*.svg",
+        "workflow-prototype.html",
+        "extension.css",
+        "design-tokens.css",
+        "material-icons.css",
+        "material-icons.woff2"
+      ],
+      "matches": [
+        "https://skynet.ru/*",
+        "https://www.skynet.ru/*"
+      ]
+    }
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "session-worker.js"
+  }
+}
+

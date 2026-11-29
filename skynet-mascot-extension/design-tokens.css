@@ -1,0 +1,23 @@
+:root,
+:host {
+  --sk-color-primary: #278a48;
+  --sk-color-primary-hover: #1f743c;
+  --sk-color-surface: #ffffff;
+  --sk-color-surface-muted: #f4f6f3;
+  --sk-color-text: #202922;
+  --sk-color-text-muted: #69766c;
+  --sk-color-border: #dfe5dd;
+  --sk-color-focus: #1677ff;
+  --sk-radius-panel: 24px;
+  --sk-radius-control: 12px;
+  --sk-radius-message: 18px;
+  --sk-radius-round: 999px;
+  --sk-space-1: 4px;
+  --sk-space-2: 8px;
+  --sk-space-3: 12px;
+  --sk-space-component: 16px;
+  --sk-space-section: 24px;
+  --sk-shadow-panel: 0 14px 48px rgb(19 44 30 / 19%);
+  --sk-font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
